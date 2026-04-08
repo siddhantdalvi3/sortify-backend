@@ -1,0 +1,32 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.pytest_cache/
+
+# Virtual environments
+.venv
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.db
+sortify.db
+
+# Input Directory
+/input
+/output
+
+# IDE specific files
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
